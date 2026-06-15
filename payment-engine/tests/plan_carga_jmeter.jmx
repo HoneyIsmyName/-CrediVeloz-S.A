@@ -1,0 +1,3 @@
+<!-- Plan de prueba JMeter (resumen) -->
+<!-- Simula 500 usuarios concurrentes liquidando creditos en el payment-engine -->
+<!-- Umbral de aceptacion: p95 < 800ms, tasa de error < 1% -->
